@@ -1,2 +1,4 @@
-# .NetWebAPI_CURDAng20
-A full-stack application in C#, .NET Core 8, and ADO.net is a backend web API tested in Swagger and saved in an MS SQL server database. I developed and responsively designed the frontend with Angular20, the library RxJS, and NgRx along with Tailwind CSS. The application will perform the CRUD operation on the contact details.
+# C#,.NetWebAPI_CURDAng20, Tailwind CSS
+The full-stack application is built with C#, .NET Core 8, and ADO.NET in the backend web API, and I used the skills of Angular 20, RxJS, and NgRx and designed the responsive application with Tailwind CSS for our frontend development. The application shows the list of the user's contact details that are coming back from the web API and that are stored in the MS SQL Server database.
+
+Skills: .Net 8.0, Node JS 20, Angular 17-20, Tailwind CSS, and MS SQL Server database.
